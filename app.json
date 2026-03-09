@@ -4,7 +4,7 @@
     "slug": "Tikzy",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/tikzy_log.png",
     "scheme": "tikzy",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
